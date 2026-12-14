@@ -1,0 +1,22 @@
+/** Only the icons Wassalni uses — imported one by one so the app bundle stays small. */
+export { default as ArrowRight } from 'lucide-react-native/icons/arrow-right';
+export { default as Bell } from 'lucide-react-native/icons/bell';
+export { default as Check } from 'lucide-react-native/icons/check';
+export { default as ChevronLeft } from 'lucide-react-native/icons/chevron-left';
+export { default as ChevronRight } from 'lucide-react-native/icons/chevron-right';
+export { default as Footprints } from 'lucide-react-native/icons/footprints';
+export { default as Gauge } from 'lucide-react-native/icons/gauge';
+export { default as LocateFixed } from 'lucide-react-native/icons/locate-fixed';
+export { default as LogOut } from 'lucide-react-native/icons/log-out';
+export { default as Map } from 'lucide-react-native/icons/map';
+export { default as MapPin } from 'lucide-react-native/icons/map-pin';
+export { default as Megaphone } from 'lucide-react-native/icons/megaphone';
+export { default as Play } from 'lucide-react-native/icons/play';
+export { default as Radio } from 'lucide-react-native/icons/radio';
+export { default as Search } from 'lucide-react-native/icons/search';
+export { default as ShieldCheck } from 'lucide-react-native/icons/shield-check';
+export { default as Square } from 'lucide-react-native/icons/square';
+export { default as ThumbsUp } from 'lucide-react-native/icons/thumbs-up';
+export { default as Timer } from 'lucide-react-native/icons/timer';
+export { default as User } from 'lucide-react-native/icons/user';
+export { default as X } from 'lucide-react-native/icons/x';

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "p-medina",
+  "name": "Médina de Tunis",
+  "nameAr": "مدينة تونس العتيقة",
+  "lat": 36.7987,
+  "lng": 10.1715
+ },
+ {
+  "id": "p-theatre",
+  "name": "Théâtre Municipal",
+  "nameAr": "المسرح البلدي",
+  "lat": 36.8005,
+  "lng": 10.1858
+ },
+ {
+  "id": "p-cathedrale",
+  "name": "Cathédrale Saint-Vincent-de-Paul",
+  "nameAr": "كاتدرائية تونس",
+  "lat": 36.7997,
+  "lng": 10.182
+ },
+ {
+  "id": "p-gare",
+  "name": "Gare de Tunis (SNCFT)",
+  "nameAr": "محطة القطار تونس",
+  "lat": 36.795,
+  "lng": 10.183
+ },
+ {
+  "id": "p-bardo-museum",
+  "name": "Musée du Bardo",
+  "nameAr": "متحف باردو",
+  "lat": 36.8096,
+  "lng": 10.1347
+ },
+ {
+  "id": "p-belvedere-park",
+  "name": "Parc du Belvédère",
+  "nameAr": "منتزه البلفيدير",
+  "lat": 36.825,
+  "lng": 10.178
+ },
+ {
+  "id": "p-zitouna",
+  "name": "Mosquée Zitouna",
+  "nameAr": "جامع الزيتونة",
+  "lat": 36.7972,
+  "lng": 10.1711
+ },
+ {
+  "id": "p-charles-nicolle",
+  "name": "Hôpital Charles Nicolle",
+  "nameAr": "مستشفى شارل نيكول",
+  "lat": 36.8023,
+  "lng": 10.1605
+ },
+ {
+  "id": "p-lafayette-market",
+  "name": "Marché Lafayette",
+  "nameAr": "سوق لافايات",
+  "lat": 36.8138,
+  "lng": 10.1838
+ }
+]

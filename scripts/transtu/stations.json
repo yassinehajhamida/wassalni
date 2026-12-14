@@ -1,0 +1,2227 @@
+{
+ "_about": "Stations for the TRANSTU network (Hiver 2026-2027). Coordinates from OpenStreetMap; 'approx' marks a district centre or a best match to check on the ground. Generated, then reviewed by hand.",
+ "stations": [
+  {
+   "id": "10-decembre",
+   "name": "10 Décembre",
+   "nameAr": "10 ديسمبر",
+   "lat": 36.84446,
+   "lng": 10.18455,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "ali-belhaouan",
+   "name": "Ali Belhaouane",
+   "nameAr": "علي بلهوان",
+   "lat": 36.80663,
+   "lng": 10.17423,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "ariana",
+   "name": "Ariana",
+   "nameAr": "أريانة",
+   "lat": 36.86017,
+   "lng": 10.19819,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "bab-alioua",
+   "name": "Bab Alioua",
+   "nameAr": "باب عليوة",
+   "lat": 36.78882,
+   "lng": 10.18041,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "barcelone",
+   "name": "Place Barcelone",
+   "nameAr": "ساحة برشلونة",
+   "lat": 36.79707,
+   "lng": 10.18023,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "bellevue",
+   "name": "Bellevue",
+   "nameAr": "بلفي",
+   "lat": 36.77296,
+   "lng": 10.1875,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "carthage-av",
+   "name": "Avenue de Carthage",
+   "nameAr": "شارع قرطاج",
+   "lat": 36.79192,
+   "lng": 10.18226,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "charguia",
+   "name": "Charguia",
+   "nameAr": "الشرقية",
+   "lat": 36.84732,
+   "lng": 10.22489,
+   "hub": true,
+   "src": "OpenStreetMap (Nominatim) (district centre)",
+   "approx": true
+  },
+  {
+   "id": "intilaka",
+   "name": "El Intilaka",
+   "nameAr": "الانطلاقة",
+   "lat": 36.8392,
+   "lng": 10.117,
+   "hub": true,
+   "src": "OpenStreetMap metro/bus station"
+  },
+  {
+   "id": "jardin-thameur",
+   "name": "Jardin Thameur",
+   "nameAr": "حديقة ثامر",
+   "lat": 36.80381,
+   "lng": 10.17791,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "khaireddine",
+   "name": "Kheireddine",
+   "nameAr": "خير الدين",
+   "lat": 36.81514,
+   "lng": 10.05708,
+   "hub": true,
+   "src": "OpenStreetMap metro station"
+  },
+  {
+   "id": "montazah",
+   "name": "El Montazah",
+   "nameAr": "المنتزه",
+   "lat": 36.7427,
+   "lng": 10.193,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "mornag",
+   "name": "Mornag",
+   "nameAr": "مرناق",
+   "lat": 36.67983,
+   "lng": 10.28954,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "slimen-kahia",
+   "name": "Slimen Kahia",
+   "nameAr": "سليمان كاهية",
+   "lat": 36.80351,
+   "lng": 10.0993,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "tebourba",
+   "name": "Tebourba",
+   "nameAr": "طبربة",
+   "lat": 36.82916,
+   "lng": 9.84437,
+   "hub": true,
+   "src": "OpenStreetMap (Nominatim) station"
+  },
+  {
+   "id": "tunis-marine",
+   "name": "Tunis Marine",
+   "nameAr": "تونس البحرية",
+   "lat": 36.80032,
+   "lng": 10.19042,
+   "hub": true,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "13-aout",
+   "name": "13 Août",
+   "nameAr": "13 أوت",
+   "lat": 36.77511,
+   "lng": 10.17918,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "14-janvier-2011",
+   "name": "14 Janvier 2011",
+   "nameAr": "14 يناير 2011",
+   "lat": 36.82287,
+   "lng": 10.13996,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "20-mars-mornaguia",
+   "name": "20 Mars (Mornaguia)",
+   "nameAr": "20 مارس",
+   "lat": 36.76168,
+   "lng": 9.99903,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "abou-el-kacem-echebbi",
+   "name": "Abou El Kacem Echebbi",
+   "nameAr": "أبو القاسم الشابي",
+   "lat": 36.75244,
+   "lng": 10.21476,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "aboubaker-errazi",
+   "name": "Aboubaker Errazi",
+   "nameAr": "أبو بكر الرازي",
+   "lat": 36.80744,
+   "lng": 10.08246,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "aeroport",
+   "name": "Aéroport Tunis-Carthage",
+   "nameAr": "مطار تونس قرطاج",
+   "lat": 36.85185,
+   "lng": 10.2295,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "bab-el-assel",
+   "name": "Bab El Assel",
+   "nameAr": "باب العسل",
+   "lat": 36.81329,
+   "lng": 10.16817,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "bab-el-khadra",
+   "name": "Bab El Khadra",
+   "nameAr": "باب الخضراء",
+   "lat": 36.81025,
+   "lng": 10.1725,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "bab-jedid",
+   "name": "Bab Jedid",
+   "nameAr": "باب الجديد",
+   "lat": 36.79216,
+   "lng": 10.17213,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "bab-menara",
+   "name": "Bab Menara",
+   "nameAr": "باب المنارة",
+   "lat": 36.79521,
+   "lng": 10.16905,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "bab-saadoun",
+   "name": "Bab Saadoun",
+   "nameAr": "باب سعدون",
+   "lat": 36.80981,
+   "lng": 10.16197,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "bach-hamba",
+   "name": "Bach Hamba",
+   "nameAr": "باش حانبة",
+   "lat": 36.95605,
+   "lng": 9.98544,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "ben-arous",
+   "name": "Ben Arous",
+   "nameAr": "بن عروس",
+   "lat": 36.75538,
+   "lng": 10.22029,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "bhar-lazreg",
+   "name": "Bhar Lazreg",
+   "nameAr": "البحر الأزرق",
+   "lat": 36.88108,
+   "lng": 10.28924,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "bir-jedid-2",
+   "name": "Bir Jedid 2",
+   "nameAr": "بئر الجديد 2",
+   "lat": 36.63841,
+   "lng": 10.20339,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "bordj-toumi",
+   "name": "Bordj Toumi",
+   "nameAr": "برج التومي",
+   "lat": 36.75471,
+   "lng": 9.7181,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "borj-chakir",
+   "name": "Borj Chakir",
+   "nameAr": "برج شكير",
+   "lat": 36.75311,
+   "lng": 10.06852,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "borj-el-amri",
+   "name": "Borj El Amri",
+   "nameAr": "برج العامري",
+   "lat": 36.71297,
+   "lng": 9.88303,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "borj-ennour",
+   "name": "Borj Ennour",
+   "nameAr": "برج النور",
+   "lat": 36.69138,
+   "lng": 9.81204,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "bou-fares",
+   "name": "Restaurant Bou Fares",
+   "nameAr": "مطعم بو فارس",
+   "lat": 36.81879,
+   "lng": 10.15775,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "bouchoucha",
+   "name": "Bouchoucha",
+   "nameAr": "بوشوشة",
+   "lat": 36.80952,
+   "lng": 10.15028,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "bouhamed",
+   "name": "Bou Hamed",
+   "nameAr": "بوحامد",
+   "lat": 36.69753,
+   "lng": 10.09333,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "boulevard-20-mars",
+   "name": "Boulevard 20 Mars",
+   "nameAr": "شارع 20 مارس",
+   "lat": 36.80833,
+   "lng": 10.14241,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "boumhel",
+   "name": "Boumhel",
+   "nameAr": "بومهل",
+   "lat": 36.72442,
+   "lng": 10.30105,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "bousalsla",
+   "name": "Cité Bou Selsla (La Marsa)",
+   "nameAr": "حي بوسلسلة",
+   "lat": 36.88267,
+   "lng": 10.30805,
+   "src": "OpenStreetMap (line 20 terminus: Cité Erriadh, La Marsa)",
+   "approx": true
+  },
+  {
+   "id": "cafe-kawakib",
+   "name": "Café El Kawakib",
+   "nameAr": "مقهى الكواكب",
+   "lat": 36.81817,
+   "lng": 10.1666,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "campus",
+   "name": "Campus",
+   "nameAr": "حرم الجامعة",
+   "lat": 36.82603,
+   "lng": 10.14398,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "campus-universitaire",
+   "name": "Campus Universitaire",
+   "nameAr": "المركب الجامعي",
+   "lat": 36.81295,
+   "lng": 10.06191,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "carthage-amilcar",
+   "name": "Carthage Amilcar",
+   "nameAr": "قرطاج أميلكار",
+   "lat": 36.86661,
+   "lng": 10.33752,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "carthage-byrsa",
+   "name": "Carthage Byrsa",
+   "nameAr": "قرطاج بيرصة",
+   "lat": 36.84622,
+   "lng": 10.32185,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "carthage-dermech",
+   "name": "Carthage Dermech",
+   "nameAr": "قرطاج درمش",
+   "lat": 36.85019,
+   "lng": 10.32571,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "carthage-hannibal",
+   "name": "Carthage Hannibal",
+   "nameAr": "قرطاج حنبعل",
+   "lat": 36.85354,
+   "lng": 10.329,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "carthage-presidence",
+   "name": "Carthage Présidence",
+   "nameAr": "قرطاج الرئاسة",
+   "lat": 36.86166,
+   "lng": 10.33504,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "carthage-salammbo",
+   "name": "Carthage Salammbô",
+   "nameAr": "قرطاج صلامبو",
+   "lat": 36.84169,
+   "lng": 10.31916,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "charles-nicolle",
+   "name": "Hôpital Charles Nicolle",
+   "nameAr": "شارل نيكول",
+   "lat": 36.80312,
+   "lng": 10.16385,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "chebedda",
+   "name": "Chebedda",
+   "nameAr": "شبدة",
+   "lat": 36.6735,
+   "lng": 10.2183,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "chorfech",
+   "name": "Chorfech",
+   "nameAr": "شرفش",
+   "lat": 36.94852,
+   "lng": 10.04942,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-18-janvier",
+   "name": "Cité 18 Janvier",
+   "nameAr": "حي 18 جانفي",
+   "lat": 36.74438,
+   "lng": 10.29515,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "cite-20-mars",
+   "name": "Cité 20 Mars",
+   "nameAr": "حي 20 مارس",
+   "lat": 36.75093,
+   "lng": 10.10034,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "cite-bokri",
+   "name": "Cité El Bokri",
+   "nameAr": "حي البكري",
+   "lat": 36.8953,
+   "lng": 10.11203,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-des-sciences",
+   "name": "Cité des sciences",
+   "nameAr": "مدينة العلوم",
+   "lat": 36.84697,
+   "lng": 10.19238,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "cite-el-amal",
+   "name": "Cité El Amal (Fouchana)",
+   "nameAr": "حي الأمل",
+   "lat": 36.70358,
+   "lng": 10.16408,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-el-elmi",
+   "name": "Cité El Elmi",
+   "nameAr": "حي العلمي",
+   "lat": 36.67013,
+   "lng": 10.16216,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-el-khadra",
+   "name": "Cité El Khadra",
+   "nameAr": "حي الخضراء",
+   "lat": 36.82921,
+   "lng": 10.19039,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "cite-el-waha",
+   "name": "Cité El Waha",
+   "nameAr": "حي الواحة",
+   "lat": 36.77787,
+   "lng": 10.07725,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-ennassim",
+   "name": "Cité Ennassim (Oued Ellil)",
+   "nameAr": "حي النسيم",
+   "lat": 36.81778,
+   "lng": 9.98081,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "cite-ennour",
+   "name": "Cité Ennour",
+   "nameAr": "حي النور",
+   "lat": 36.75147,
+   "lng": 10.20472,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "cite-erriadh-fouchana",
+   "name": "Cité Erriadh (Fouchana)",
+   "nameAr": "حي الرياض",
+   "lat": 36.70223,
+   "lng": 10.16243,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "cite-essaada",
+   "name": "Cité Essaada (Mohamedia)",
+   "nameAr": "حي السعادة",
+   "lat": 36.65575,
+   "lng": 10.16399,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "cite-hached-ben-arous",
+   "name": "Cité Hached (Ben Arous)",
+   "nameAr": "حي حشاد",
+   "lat": 36.7505,
+   "lng": 10.23775,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-hafsia",
+   "name": "Cité Hafsia",
+   "nameAr": "حي الحفصية",
+   "lat": 36.73383,
+   "lng": 9.91697,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-mechtel",
+   "name": "Cité El Mechtel",
+   "nameAr": "حي المشتل",
+   "lat": 36.79259,
+   "lng": 10.09598,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-mellaha",
+   "name": "Cité El Mellaha",
+   "nameAr": "حي الملاحة",
+   "lat": 36.85702,
+   "lng": 10.18335,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-mongi-slim",
+   "name": "Cité Mongi Slim",
+   "nameAr": "حي المنجي سليم",
+   "lat": 36.90513,
+   "lng": 10.02632,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-municipale",
+   "name": "Cité Municipale",
+   "nameAr": "الحي البلدي",
+   "lat": 36.74843,
+   "lng": 10.18869,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "cite-orangers",
+   "name": "Cité des Orangers",
+   "nameAr": "حي البرتقال",
+   "lat": 36.81509,
+   "lng": 10.08343,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-radio",
+   "name": "Cité La Radio",
+   "nameAr": "حي الإذاعة والتلفزة",
+   "lat": 36.79563,
+   "lng": 10.08935,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-sportive",
+   "name": "Cité Sportive",
+   "nameAr": "الحي الرياضي",
+   "lat": 36.8385,
+   "lng": 10.18198,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "cite-sprols",
+   "name": "Cité Sprols",
+   "nameAr": "حي سبرولس",
+   "lat": 36.82659,
+   "lng": 10.11644,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-thameur",
+   "name": "Cité Thameur",
+   "nameAr": "حي ثامر",
+   "lat": 36.76474,
+   "lng": 10.20866,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "cite-zayatine",
+   "name": "Cité Ezzayatine",
+   "nameAr": "حي الزياتين",
+   "lat": 36.82379,
+   "lng": 10.15496,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "den-den",
+   "name": "Den Den",
+   "nameAr": "الدندان",
+   "lat": 36.80223,
+   "lng": 10.11077,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "depot-zahrouni",
+   "name": "Dépôt Ezzahrouni",
+   "nameAr": "مستودع الزهروني",
+   "lat": 36.777,
+   "lng": 10.09116,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "douar-hicher",
+   "name": "Douar Hicher",
+   "nameAr": "دوار هيشر",
+   "lat": 36.82374,
+   "lng": 10.09606,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "drijet",
+   "name": "Drijet",
+   "nameAr": "الدريجات",
+   "lat": 36.62393,
+   "lng": 9.84527,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "ecole-francaise-omrane",
+   "name": "École française d'El Omrane",
+   "nameAr": "المدرسة الفرنسية العمران",
+   "lat": 36.81797,
+   "lng": 10.16554,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "eddekhila",
+   "name": "Eddekhila",
+   "nameAr": "الدخيلة",
+   "lat": 36.86586,
+   "lng": 9.7102,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "el-ghazela",
+   "name": "El Ghazela",
+   "nameAr": "حي الغزالة",
+   "lat": 36.88177,
+   "lng": 10.17543,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "el-habibia",
+   "name": "El Habibia",
+   "nameAr": "الحبيبية",
+   "lat": 36.81087,
+   "lng": 9.95371,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "el-kabaria",
+   "name": "El Kabaria",
+   "nameAr": "الكبارية",
+   "lat": 36.75987,
+   "lng": 10.19053,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "el-manar",
+   "name": "El Manar",
+   "nameAr": "المنار",
+   "lat": 36.84398,
+   "lng": 10.15394,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "el-mansoura",
+   "name": "El Mansoura (Djedeida)",
+   "nameAr": "المنصورة",
+   "lat": 36.78609,
+   "lng": 9.90002,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "el-mechtel-omrane",
+   "name": "El Mechtel (El Omrane)",
+   "nameAr": "المشتل",
+   "lat": 36.81353,
+   "lng": 10.17235,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "el-mourouj-1",
+   "name": "El Mourouj 1",
+   "nameAr": "المروج 1",
+   "lat": 36.73848,
+   "lng": 10.20656,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "el-mourouj-2",
+   "name": "El Mourouj 2",
+   "nameAr": "المروج 2",
+   "lat": 36.74209,
+   "lng": 10.19774,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "el-mourouj-3",
+   "name": "El Mourouj 3",
+   "nameAr": "المروج 3",
+   "lat": 36.72872,
+   "lng": 10.21072,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "el-mourouj-4",
+   "name": "El Mourouj 4",
+   "nameAr": "المروج 4",
+   "lat": 36.7198,
+   "lng": 10.21639,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "el-ouardia-6",
+   "name": "El Ouardia 6",
+   "nameAr": "الوردية 6",
+   "lat": 36.7542,
+   "lng": 10.19908,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "ennahli",
+   "name": "Ennahli",
+   "nameAr": "النحلي",
+   "lat": 36.90181,
+   "lng": 10.122,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "ennasr",
+   "name": "Ennasr",
+   "nameAr": "حي النصر",
+   "lat": 36.86226,
+   "lng": 10.16975,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "ennesri",
+   "name": "Ennesri",
+   "nameAr": "النسري",
+   "lat": 36.74504,
+   "lng": 10.19041,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "environnement",
+   "name": "Environnement",
+   "nameAr": "البيئة",
+   "lat": 36.73315,
+   "lng": 10.21033,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "essaida",
+   "name": "Essaida",
+   "nameAr": "السعيدية",
+   "lat": 36.80543,
+   "lng": 10.1267,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "ettadhamen",
+   "name": "Ettadhamen",
+   "nameAr": "التضامن",
+   "lat": 36.83572,
+   "lng": 10.1177,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "ettahrir",
+   "name": "Ettahrir",
+   "nameAr": "التحرير",
+   "lat": 36.8291,
+   "lng": 10.12868,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "ezzayatine-terminus",
+   "name": "Ezzayatine (terminus 12)",
+   "nameAr": "حي الزياتين (نهاية الخط)",
+   "lat": 36.82521,
+   "lng": 10.15386,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "ezzouhour",
+   "name": "Ezzouhour",
+   "nameAr": "الزهور",
+   "lat": 36.79781,
+   "lng": 10.14413,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "ezzouhour-4",
+   "name": "Ezzouhour 4",
+   "nameAr": "حي الزهور 4",
+   "lat": 36.79082,
+   "lng": 10.12019,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "ezzouhour-5",
+   "name": "Ezzouhour 5",
+   "nameAr": "حي الزهور 5",
+   "lat": 36.78845,
+   "lng": 10.10456,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "farhat-hached",
+   "name": "Farhat Hached",
+   "nameAr": "فرحات حشاد",
+   "lat": 36.7979,
+   "lng": 10.1861,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "ferch-annabi",
+   "name": "Ferch Annabi",
+   "nameAr": "فرش العنابي",
+   "lat": 36.61735,
+   "lng": 10.17771,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "gammarth",
+   "name": "Gammarth",
+   "nameAr": "قمرت",
+   "lat": 36.90647,
+   "lng": 10.30286,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "ghazeli",
+   "name": "Ghazeli",
+   "nameAr": "الغزالي",
+   "lat": 36.75462,
+   "lng": 10.18761,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "grands-brules",
+   "name": "Centre des Grands Brûlés",
+   "nameAr": "مركز الإصابات والحروق البليغة",
+   "lat": 36.74734,
+   "lng": 10.21418,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "griaat",
+   "name": "El Griaat",
+   "nameAr": "القريعات",
+   "lat": 36.6585,
+   "lng": 9.78636,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "hopital-mami",
+   "name": "Hôpital Abderrahmen Mami",
+   "nameAr": "مستشفى عبد الرحمان مامي",
+   "lat": 36.86925,
+   "lng": 10.17853,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "hopital-rabta",
+   "name": "Hôpital La Rabta",
+   "nameAr": "مستشفى الرابطة",
+   "lat": 36.8023,
+   "lng": 10.15503,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "hopital-razi",
+   "name": "Hôpital Razi (Manouba)",
+   "nameAr": "مستشفى الرازي",
+   "lat": 36.81083,
+   "lng": 10.08325,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "hrairia",
+   "name": "El Hrairia",
+   "nameAr": "الحرايرية",
+   "lat": 36.78688,
+   "lng": 10.10562,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "ibn-khaldoun",
+   "name": "Ibn Khaldoun",
+   "nameAr": "ابن خلدون",
+   "lat": 36.83072,
+   "lng": 10.13419,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "ibn-sina",
+   "name": "Ibn Sina",
+   "nameAr": "ابن سينا",
+   "lat": 36.75425,
+   "lng": 10.19395,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "jaafar",
+   "name": "Jaafar (Raoued)",
+   "nameAr": "جعفر",
+   "lat": 36.91569,
+   "lng": 10.1827,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "jallou",
+   "name": "Jallou",
+   "nameAr": "جلّو",
+   "lat": 36.90113,
+   "lng": 9.9452,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "jardins-menzah",
+   "name": "Jardins d'El Menzah",
+   "nameAr": "حدائق المنزه",
+   "lat": 36.8611,
+   "lng": 10.13304,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "jebbes",
+   "name": "El Jebbes",
+   "nameAr": "الجباس",
+   "lat": 36.90416,
+   "lng": 10.09144,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "jebel-lahmar",
+   "name": "Jebel Lahmar",
+   "nameAr": "الجبل الأحمر",
+   "lat": 36.81963,
+   "lng": 10.16318,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "jebel-ressas",
+   "name": "Jebel Ressas",
+   "nameAr": "جبل الرصاص",
+   "lat": 36.60321,
+   "lng": 10.3302,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "kalaat-andalous",
+   "name": "Kalâat el-Andalous",
+   "nameAr": "قلعة الأندلس",
+   "lat": 37.06245,
+   "lng": 10.11815,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "kantaret-bizerte",
+   "name": "Pont de Bizerte",
+   "nameAr": "قنطرة بنزرت",
+   "lat": 36.99287,
+   "lng": 10.06203,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "kasbah",
+   "name": "La Kasbah",
+   "nameAr": "القصبة",
+   "lat": 36.79634,
+   "lng": 10.16812,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "khaled-ibn-walid",
+   "name": "Cité Khaled Ibn El Walid",
+   "nameAr": "حي خالد ابن الوليد",
+   "lat": 36.82689,
+   "lng": 10.08206,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "khasnadar",
+   "name": "Khasnadar",
+   "nameAr": "خزندار",
+   "lat": 36.8042,
+   "lng": 10.12173,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "khereddine-tgm",
+   "name": "Khereddine",
+   "nameAr": "خير الدين",
+   "lat": 36.82893,
+   "lng": 10.31162,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "ksar-said-2",
+   "name": "Ksar Saïd 2",
+   "nameAr": "قصر السعيد 2",
+   "lat": 36.82287,
+   "lng": 10.1224,
+   "src": "OpenStreetMap bus_station"
+  },
+  {
+   "id": "l-aeroport",
+   "name": "L'Aéroport",
+   "nameAr": "المرسى الجوية",
+   "lat": 36.83204,
+   "lng": 10.31389,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "l-artisanat",
+   "name": "L'Artisanat",
+   "nameAr": "صناعات تقليدية",
+   "lat": 36.80292,
+   "lng": 10.11602,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "l-independance",
+   "name": "L'Indépendance",
+   "nameAr": "الاستقلال",
+   "lat": 36.85439,
+   "lng": 10.19593,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "la-corniche",
+   "name": "La Corniche",
+   "nameAr": "الكورنيش",
+   "lat": 36.87971,
+   "lng": 10.33932,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "la-goulette",
+   "name": "La Goulette",
+   "nameAr": "حلق الوادي",
+   "lat": 36.81803,
+   "lng": 10.30198,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "la-goulette-casino",
+   "name": "La Goulette Casino",
+   "nameAr": "حلق الوادي الكازينو",
+   "lat": 36.82424,
+   "lng": 10.30873,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "la-goulette-neuve",
+   "name": "La Goulette Neuve",
+   "nameAr": "حلق الوادي الجديد",
+   "lat": 36.81993,
+   "lng": 10.30565,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "la-jeunesse",
+   "name": "La Jeunesse",
+   "nameAr": "الشباب",
+   "lat": 36.83329,
+   "lng": 10.18279,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "la-manouba",
+   "name": "La Manouba",
+   "nameAr": "منوبة",
+   "lat": 36.81133,
+   "lng": 10.0947,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "la-marsa",
+   "name": "La Marsa",
+   "nameAr": "المرسى",
+   "lat": 36.87909,
+   "lng": 10.32768,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "la-marsa-plage",
+   "name": "La Marsa Plage",
+   "nameAr": "شاطئ المرسى",
+   "lat": 36.88285,
+   "lng": 10.33368,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "larbi-kabadi",
+   "name": "Larbi Kabadi (El Omrane)",
+   "nameAr": "العربي الكبادي",
+   "lat": 36.81491,
+   "lng": 10.16845,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "le-bac",
+   "name": "Le Bac",
+   "nameAr": "البطاح",
+   "lat": 36.81421,
+   "lng": 10.29238,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "le-bardo",
+   "name": "Le Bardo",
+   "nameAr": "باردو",
+   "lat": 36.80722,
+   "lng": 10.13523,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "le-kram",
+   "name": "Le Kram",
+   "nameAr": "الكرم",
+   "lat": 36.83634,
+   "lng": 10.31667,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "les-jardins",
+   "name": "Les Jardins",
+   "nameAr": "الحدائق",
+   "lat": 36.82351,
+   "lng": 10.18563,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "les-jasmins",
+   "name": "Les Jasmins",
+   "nameAr": "الياسمين",
+   "lat": 36.82584,
+   "lng": 10.13462,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "lycee-ettadhamen",
+   "name": "Lycée Ettadhamen",
+   "nameAr": "معهد حي التضامن",
+   "lat": 36.83668,
+   "lng": 10.10678,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "manouba-metro",
+   "name": "Manouba",
+   "nameAr": "منوبة",
+   "lat": 36.8021,
+   "lng": 10.10266,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "mansoura-soukra",
+   "name": "Cité Mansoura (Soukra)",
+   "nameAr": "حي المنصورة",
+   "lat": 36.88383,
+   "lng": 10.19968,
+   "src": "OpenStreetMap",
+   "approx": true
+  },
+  {
+   "id": "marche-central",
+   "name": "Marché Central",
+   "nameAr": "السوق المركزية",
+   "lat": 36.79744,
+   "lng": 10.17731,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "marche-zayatine",
+   "name": "Marché d'Ezzayatine",
+   "nameAr": "السوق البلدي الزياتين",
+   "lat": 36.82034,
+   "lng": 10.15673,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "marina-gammarth",
+   "name": "Marina Gammarth",
+   "nameAr": "مرسى قمرت",
+   "lat": 36.92082,
+   "lng": 10.30775,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "martyrs",
+   "name": "Martyrs",
+   "nameAr": "الشهداء",
+   "lat": 36.72356,
+   "lng": 10.21212,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "medina-jedida",
+   "name": "Médina Jedida",
+   "nameAr": "المدينة الجديدة",
+   "lat": 36.74295,
+   "lng": 10.25076,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "meftah-saadallah",
+   "name": "Meftah Saadallah",
+   "nameAr": "مفتاح سعد الله",
+   "lat": 36.81307,
+   "lng": 10.15629,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "megrine-chaker",
+   "name": "Mégrine Chaker",
+   "nameAr": "مقرين شاكر",
+   "lat": 36.77989,
+   "lng": 10.22375,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "megrine-coteaux",
+   "name": "Mégrine Coteaux",
+   "nameAr": "مقرين كوطو",
+   "lat": 36.77073,
+   "lng": 10.23184,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "menzah-6",
+   "name": "El Menzah 6",
+   "nameAr": "المنزه 6",
+   "lat": 36.84946,
+   "lng": 10.16258,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "menzah-9",
+   "name": "El Menzah 9",
+   "nameAr": "المنزه 9",
+   "lat": 36.852,
+   "lng": 10.14818,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "mghira",
+   "name": "El Mghira",
+   "nameAr": "المغيرة",
+   "lat": 36.72115,
+   "lng": 10.15608,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "min-affaires-etrangeres",
+   "name": "Ministère des Affaires étrangères",
+   "nameAr": "وزارة الخارجية",
+   "lat": 36.82956,
+   "lng": 10.15904,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "min-sante",
+   "name": "Ministère de la Santé",
+   "nameAr": "وزارة الصحة",
+   "lat": 36.80807,
+   "lng": 10.15779,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "mohamed-manachou",
+   "name": "Mohamed Manachou",
+   "nameAr": "محمد مناشو",
+   "lat": 36.78211,
+   "lng": 10.17986,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "mohamed-v",
+   "name": "Mohamed V",
+   "nameAr": "محمد الخامس",
+   "lat": 36.81594,
+   "lng": 10.18321,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "mohammed-ali",
+   "name": "Mohammed Ali",
+   "nameAr": "محمد علي",
+   "lat": 36.76774,
+   "lng": 10.18399,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "moncef-bey-metro",
+   "name": "Moncef Bey",
+   "nameAr": "المنصف باي",
+   "lat": 36.80526,
+   "lng": 10.09066,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "moncef-bey-tunis",
+   "name": "Moncef Bey",
+   "nameAr": "المنصف باي",
+   "lat": 36.79294,
+   "lng": 10.18563,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "naassen-1",
+   "name": "Naassen 1",
+   "nameAr": "نعسان 1",
+   "lat": 36.7031,
+   "lng": 10.23286,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "nelson-mandela",
+   "name": "Nelson Mandela",
+   "nameAr": "نيلسون مانديلا",
+   "lat": 36.8111,
+   "lng": 10.18256,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "omrane-superieur",
+   "name": "Omrane Superieur",
+   "nameAr": "العمران الأعلى",
+   "lat": 36.83059,
+   "lng": 10.12401,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "oudhna",
+   "name": "Oudhna",
+   "nameAr": "أوذنة",
+   "lat": 36.60005,
+   "lng": 10.18203,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "oued-ellil",
+   "name": "Oued Ellil",
+   "nameAr": "وادي الليل",
+   "lat": 36.83767,
+   "lng": 10.04224,
+   "src": "OpenStreetMap",
+   "approx": true
+  },
+  {
+   "id": "palais-al-warda",
+   "name": "Palais Al-Warda",
+   "nameAr": "قصر الوردة",
+   "lat": 36.8103,
+   "lng": 10.06795,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "palestine",
+   "name": "Palestine",
+   "nameAr": "فلسطين",
+   "lat": 36.8202,
+   "lng": 10.1822,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "place-de-la-republique",
+   "name": "Place de la République",
+   "nameAr": "ساحة الجمهورية",
+   "lat": 36.80649,
+   "lng": 10.18086,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "place-sala",
+   "name": "Place Sala (Ariana)",
+   "nameAr": "ساحة سالا",
+   "lat": 36.85814,
+   "lng": 10.19142,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "port-rades",
+   "name": "Port de Radès",
+   "nameAr": "ميناء رادس",
+   "lat": 36.80012,
+   "lng": 10.26561,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "prison-mornaguia",
+   "name": "Prison civile de Mornaguia",
+   "nameAr": "السجن المدني بالمرناقية",
+   "lat": 36.73984,
+   "lng": 9.97556,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "rades-foret",
+   "name": "Radès Forêt",
+   "nameAr": "رادس الغابة",
+   "lat": 36.75305,
+   "lng": 10.26568,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "raoued-plage",
+   "name": "Raoued Plage",
+   "nameAr": "شاطئ رواد",
+   "lat": 36.9593,
+   "lng": 10.22648,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "rommana",
+   "name": "Rommana",
+   "nameAr": "الرمانة",
+   "lat": 36.82353,
+   "lng": 10.15091,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "rue-de-turquie",
+   "name": "Rue de Turquie",
+   "nameAr": "نهج تركيا",
+   "lat": 36.7991,
+   "lng": 10.18637,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "sanhaja",
+   "name": "Sanhaja",
+   "nameAr": "صنهاجة",
+   "lat": 36.81163,
+   "lng": 10.02414,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "sidi-amor-raoued",
+   "name": "Sidi Amor (Raoued)",
+   "nameAr": "سيدي عمر",
+   "lat": 36.9398,
+   "lng": 10.1786,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "sidi-bou-said",
+   "name": "Sidi Bou Saïd",
+   "nameAr": "سيدي بوسعيد",
+   "lat": 36.87061,
+   "lng": 10.3421,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "sidi-dhrif",
+   "name": "Sidi Dhrif",
+   "nameAr": "سيدي الظريف",
+   "lat": 36.87576,
+   "lng": 10.33975,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "sidi-el-bechir",
+   "name": "Sidi El Béchir",
+   "nameAr": "سيدي البشير",
+   "lat": 36.79147,
+   "lng": 10.1775,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "sidi-frej",
+   "name": "Sidi Frej",
+   "nameAr": "سيدي فرج",
+   "lat": 36.64481,
+   "lng": 10.09518,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "sidi-hassine",
+   "name": "Sidi Hassine",
+   "nameAr": "سيدي حسين",
+   "lat": 36.77084,
+   "lng": 10.11025,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "sidi-hmida",
+   "name": "Sidi Hmida",
+   "nameAr": "سيدي حميدة",
+   "lat": 36.62732,
+   "lng": 9.90678,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "sidi-medien",
+   "name": "Sidi Medien",
+   "nameAr": "سيدي مدين",
+   "lat": 36.62493,
+   "lng": 9.74657,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "sidi-salah",
+   "name": "Sidi Salah",
+   "nameAr": "سيدي صالح",
+   "lat": 36.88434,
+   "lng": 10.22128,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "sidi-soufiane",
+   "name": "Sidi Soufiane",
+   "nameAr": "سيدي سفيان",
+   "lat": 36.86778,
+   "lng": 10.20846,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "sidi-thabet",
+   "name": "Sidi Thabet",
+   "nameAr": "سيدي ثابت",
+   "lat": 36.90851,
+   "lng": 10.04255,
+   "src": "OpenStreetMap"
+  },
+  {
+   "id": "sidi-yahia",
+   "name": "Cimetière Sidi Yahia",
+   "nameAr": "مقبرة سيدي يحي",
+   "lat": 36.81633,
+   "lng": 10.15935,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "tahar-haddad",
+   "name": "Tahar Haddad",
+   "nameAr": "الطاهر الحداد",
+   "lat": 36.76073,
+   "lng": 10.18697,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "tarhouna",
+   "name": "Tarhouna",
+   "nameAr": "طرهونة",
+   "lat": 36.64538,
+   "lng": 10.36039,
+   "src": "OpenStreetMap (Nominatim)",
+   "approx": true
+  },
+  {
+   "id": "technopole",
+   "name": "Technopole",
+   "nameAr": "القطب التكنولوجي",
+   "lat": 36.8091,
+   "lng": 10.07542,
+   "src": "OpenStreetMap (metro/TGM stop)"
+  },
+  {
+   "id": "tunisie-telecom-kasbah",
+   "name": "Tunisie Telecom (Kasbah)",
+   "nameAr": "إتصالات تونس",
+   "lat": 36.80026,
+   "lng": 10.16519,
+   "src": "OpenStreetMap (bus stop)"
+  },
+  {
+   "id": "univ-manouba",
+   "name": "Université de la Manouba",
+   "nameAr": "جامعة منوبة",
+   "lat": 36.81602,
+   "lng": 10.06178,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "yasminet",
+   "name": "El Yasminet",
+   "nameAr": "الياسمينات",
+   "lat": 36.72857,
+   "lng": 10.24227,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "zi-el-fejja",
+   "name": "Zone industrielle (El Fejja)",
+   "nameAr": "المنطقة الصناعية",
+   "lat": 36.73624,
+   "lng": 9.94505,
+   "src": "OpenStreetMap (Nominatim)"
+  },
+  {
+   "id": "zouitina",
+   "name": "Zouitina",
+   "nameAr": "الزويتينة",
+   "lat": 36.81762,
+   "lng": 9.81088,
+   "src": "OpenStreetMap (Nominatim)"
+  }
+ ],
+ "destinations": {
+  "حي ثامر": [
+   "cite-thameur"
+  ],
+  "المدينة الجديدة": [
+   "medina-jedida"
+  ],
+  "الياسمينات": [
+   "yasminet"
+  ],
+  "البطاح": [
+   "le-bac"
+  ],
+  "ميناء رادس": [
+   "port-rades"
+  ],
+  "مقرين كوطو": [
+   "megrine-coteaux"
+  ],
+  "مقرين شاكر": [
+   "megrine-chaker"
+  ],
+  "رادس الغابة": [
+   "rades-foret"
+  ],
+  "مستشفى الحروق البليغة": [
+   "grands-brules"
+  ],
+  "بن عروس": [
+   "ben-arous"
+  ],
+  "مرناق": [
+   "mornag"
+  ],
+  "مرناق عبر الطريق الوطنية 1 - بوجردقة": [
+   "mornag"
+  ],
+  "مرناق عبر الطريق الوطنية 1 - شالة": [
+   "mornag"
+  ],
+  "بلفي": [
+   "bellevue"
+  ],
+  "المروج 1": [
+   "el-mourouj-1"
+  ],
+  "ابن سينا": [
+   "ibn-sina"
+  ],
+  "بومهل": [
+   "boumhel"
+  ],
+  "بومهل عبر الطريق الوطنية 1": [
+   "boumhel"
+  ],
+  "برج العامري": [
+   "borj-el-amri"
+  ],
+  "برج العامري/الحفصية": [
+   "cite-hafsia",
+   "borj-el-amri"
+  ],
+  "طبربة / برج العامري": [
+   "borj-el-amri",
+   "tebourba"
+  ],
+  "قريعات": [
+   "griaat"
+  ],
+  "20 مارس": [
+   "20-mars-mornaguia"
+  ],
+  "الدريجات": [
+   "drijet"
+  ],
+  "سيدي حميدة": [
+   "sidi-hmida"
+  ],
+  "برج النور": [
+   "borj-ennour"
+  ],
+  "سيدي مدين": [
+   "sidi-medien"
+  ],
+  "سجن المرناقية": [
+   "prison-mornaguia"
+  ],
+  "السجن المدني المرناقية": [
+   "prison-mornaguia"
+  ],
+  "حي الاذاعة والتلفزة": [
+   "cite-radio"
+  ],
+  "حي البرتقال": [
+   "cite-orangers"
+  ],
+  "المغيرة": [
+   "mghira"
+  ],
+  "مغيرة": [
+   "mghira"
+  ],
+  "طبربة": [
+   "tebourba"
+  ],
+  "خالد ابن الوليد": [
+   "khaled-ibn-walid"
+  ],
+  "حي خالد ابن الوليد": [
+   "khaled-ibn-walid"
+  ],
+  "سيدي حسين": [
+   "sidi-hassine"
+  ],
+  "الشرقية": [
+   "charguia"
+  ],
+  "حي الزهور5": [
+   "ezzouhour-5"
+  ],
+  "العمران الأعلى": [
+   "omrane-superieur"
+  ],
+  "حي المشتل": [
+   "cite-mechtel"
+  ],
+  "مرسى قمرت": [
+   "marina-gammarth"
+  ],
+  "رواد الشاطئ": [
+   "raoued-plage"
+  ],
+  "جامع واد الليل": [
+   "oued-ellil"
+  ],
+  "سيدي ثابت": [
+   "sidi-thabet"
+  ],
+  "حي التضامن": [
+   "ettadhamen"
+  ],
+  "مستودع الزهروني": [
+   "depot-zahrouni"
+  ],
+  "حي 20 مارس": [
+   "cite-20-mars"
+  ],
+  "حي السعادة": [
+   "cite-essaada"
+  ],
+  "حي العلمي": [
+   "cite-el-elmi"
+  ],
+  "أوذنة": [
+   "oudhna"
+  ],
+  "شبدة": [
+   "chebedda"
+  ],
+  "سيدي فرج": [
+   "sidi-frej"
+  ],
+  "حي حشاد": [
+   "cite-hached-ben-arous"
+  ],
+  "حي الأمل": [
+   "cite-el-amal"
+  ],
+  "بئر فرش عنابي": [
+   "ferch-annabi"
+  ],
+  "فرش العنابي": [
+   "ferch-annabi"
+  ],
+  "جبل الرصاص": [
+   "jebel-ressas"
+  ],
+  "طرهونة القديمة": [
+   "tarhouna"
+  ],
+  "قلعة الأندلس": [
+   "kalaat-andalous"
+  ],
+  "حي منجي سليم": [
+   "cite-mongi-slim"
+  ],
+  "الجباس": [
+   "jebbes"
+  ],
+  "دوار هيشر": [
+   "douar-hicher"
+  ],
+  "المركب التجاري بالنحلي": [
+   "ennahli"
+  ],
+  "دائري وسط العاصمة عبر محمد 5": [
+   "mohamed-v"
+  ],
+  "صلامبو": [
+   "carthage-salammbo"
+  ],
+  "حي سبرولس": [
+   "cite-sprols"
+  ],
+  "الرازي/منوبة": [
+   "hopital-razi"
+  ],
+  "مستشفى لأمراض الصدرية أريانة": [
+   "hopital-mami"
+  ],
+  "حي الزياتين": [
+   "ezzayatine-terminus"
+  ],
+  "حي الزهور": [
+   "ezzouhour"
+  ],
+  "الحرارية": [
+   "hrairia"
+  ],
+  "حي الزهور4": [
+   "ezzouhour-4"
+  ],
+  "حي بوسلسلة": [
+   "bousalsla"
+  ],
+  "البحر الازرق": [
+   "bhar-lazreg"
+  ],
+  "قمرت": [
+   "gammarth"
+  ],
+  "قرطاج": [
+   "carthage-hannibal"
+  ],
+  "برج شاكر": [
+   "borj-chakir"
+  ],
+  "بوحامد": [
+   "bouhamed"
+  ],
+  "المنصورة 2": [
+   "mansoura-soukra"
+  ],
+  "البكري": [
+   "cite-bokri"
+  ],
+  "حي البكري": [
+   "cite-bokri"
+  ],
+  "قرية الواحة": [
+   "cite-el-waha"
+  ],
+  "المنزه 6": [
+   "menzah-6"
+  ],
+  "الجبل الأحمر": [
+   "jebel-lahmar"
+  ],
+  "البحيرة-الكرم": [
+   "le-kram"
+  ],
+  "10 ديسمبر": [
+   "10-decembre"
+  ],
+  "مركب المنار": [
+   "el-manar"
+  ],
+  "وزارة الخارجية": [
+   "min-affaires-etrangeres"
+  ],
+  "حدائق المنزه 1و2": [
+   "jardins-menzah"
+  ],
+  "وزارة الصحة": [
+   "min-sante"
+  ],
+  "الرابطة": [
+   "hopital-rabta"
+  ],
+  "قرية جعفر": [
+   "jaafar"
+  ],
+  "جامعة منوبة": [
+   "univ-manouba"
+  ],
+  "المرسى": [
+   "la-marsa"
+  ],
+  "ساحة سلا": [
+   "place-sala"
+  ],
+  "مطار تونس قرطاج": [
+   "aeroport"
+  ],
+  "سيدي صالح": [
+   "sidi-salah"
+  ],
+  "المنزه 9": [
+   "menzah-9"
+  ],
+  "منوبة": [
+   "la-manouba"
+  ],
+  "السوق المركزي": [
+   "marche-central"
+  ],
+  "حي الرياض": [
+   "cite-erriadh-fouchana"
+  ],
+  "بئر الجديد 2": [
+   "bir-jedid-2"
+  ],
+  "نعسان 1": [
+   "naassen-1"
+  ],
+  "صنهاجة": [
+   "sanhaja"
+  ],
+  "حي النسيم": [
+   "cite-ennassim"
+  ],
+  "ترابط خير الدين": [
+   "khaireddine"
+  ],
+  "المنطقة الصناعية منوبة": [
+   "zi-el-fejja"
+  ],
+  "برج التومي": [
+   "bordj-toumi"
+  ],
+  "الدخيلة": [
+   "eddekhila"
+  ],
+  "قصر سعيد2": [
+   "ksar-said-2"
+  ],
+  "معهد حي التضامن": [
+   "lycee-ettadhamen"
+  ],
+  "الحبيبية2": [
+   "el-habibia"
+  ],
+  "جلو": [
+   "jallou"
+  ],
+  "جلّو": [
+   "jallou"
+  ],
+  "حي التحرير": [
+   "ettahrir"
+  ],
+  "قنطرة بنزرت": [
+   "kantaret-bizerte"
+  ],
+  "باش حانبة": [
+   "bach-hamba"
+  ],
+  "شرفش": [
+   "chorfech"
+  ],
+  "منصورة": [
+   "el-mansoura"
+  ],
+  "الزويتينة": [
+   "zouitina"
+  ],
+  "حي 18 جانفي": [
+   "cite-18-janvier"
+  ],
+  "سيدي سفيان": [
+   "sidi-soufiane"
+  ],
+  "حي الملاحة": [
+   "cite-mellaha"
+  ],
+  "حي الغزالة": [
+   "el-ghazela"
+  ],
+  "سيدي عمر": [
+   "sidi-amor-raoued"
+  ],
+  "حلق الوادي": [
+   "la-goulette"
+  ],
+  "حي النصر": [
+   "ennasr"
+  ],
+  "أريانة": null,
+  "ابن خلدون": null,
+  "خير الدين": null,
+  "الانطلاقة": null,
+  "المروج 4": null,
+  "المرسى الشاطئ": null
+ },
+ "perLine": {
+  "montazah|حي النصر": null
+ },
+ "unresolved": {
+  "جامع الهدى - القرية المتوسطية": "no match in OpenStreetMap",
+  "طبلتش/قصر جديد": "no match in OpenStreetMap",
+  "حي حسان بلخوجة": "street name exists in 3 districts; terminus unknown",
+  "طيب المهيري": "several Cité Taieb Mhiri; none near Slimen Kahia",
+  "حي البساتين": "several Cité El Bassatine; terminus unknown",
+  "حي الوردة2": "no match in OpenStreetMap",
+  "ضيعة بوعزيز": "no match in OpenStreetMap",
+  "حي جبري": "no match in OpenStreetMap",
+  "حي محمد علي": "3 places with this name; terminus unknown",
+  "أريانة البرارجة": "no match in OpenStreetMap",
+  "نور جعفر": "no match in OpenStreetMap",
+  "دائري وسط العاصمة عبر 9 افريل": "circular route; path not published"
+ },
+ "routes": {
+  "M1": [
+   "barcelone",
+   "bab-alioua",
+   "mohamed-manachou",
+   "13-aout",
+   "mohammed-ali",
+   "el-kabaria",
+   "ibn-sina",
+   "el-ouardia-6",
+   "cite-ennour",
+   "abou-el-kacem-echebbi",
+   "ben-arous"
+  ],
+  "M2": [
+   "place-de-la-republique",
+   "nelson-mandela",
+   "mohamed-v",
+   "palestine",
+   "les-jardins",
+   "cite-el-khadra",
+   "la-jeunesse",
+   "cite-sportive",
+   "10-decembre",
+   "cite-des-sciences",
+   "l-independance",
+   "ariana"
+  ],
+  "M3": [
+   "barcelone",
+   "place-de-la-republique",
+   "bab-el-khadra",
+   "bab-el-assel",
+   "bab-saadoun",
+   "meftah-saadallah",
+   "rommana",
+   "campus",
+   "14-janvier-2011",
+   "les-jasmins",
+   "ibn-khaldoun"
+  ],
+  "M4": [
+   "tunis-marine",
+   "farhat-hached",
+   "barcelone",
+   "place-de-la-republique",
+   "bab-el-khadra",
+   "bab-el-assel",
+   "bab-saadoun",
+   "bouchoucha",
+   "boulevard-20-mars",
+   "le-bardo",
+   "essaida",
+   "khasnadar",
+   "l-artisanat",
+   "den-den",
+   "manouba-metro",
+   "moncef-bey-metro",
+   "aboubaker-errazi",
+   "technopole",
+   "palais-al-warda",
+   "campus-universitaire",
+   "khaireddine"
+  ],
+  "M5": [
+   "barcelone",
+   "place-de-la-republique",
+   "bab-el-khadra",
+   "bab-el-assel",
+   "bab-saadoun",
+   "meftah-saadallah",
+   "rommana",
+   "campus",
+   "14-janvier-2011",
+   "les-jasmins",
+   "ettahrir",
+   "omrane-superieur",
+   "ettadhamen",
+   "intilaka"
+  ],
+  "M6": [
+   "tunis-marine",
+   "farhat-hached",
+   "barcelone",
+   "bab-alioua",
+   "mohamed-manachou",
+   "13-aout",
+   "mohammed-ali",
+   "tahar-haddad",
+   "ghazeli",
+   "cite-municipale",
+   "ennesri",
+   "montazah",
+   "el-mourouj-2",
+   "el-mourouj-1",
+   "environnement",
+   "el-mourouj-3",
+   "martyrs",
+   "el-mourouj-4"
+  ],
+  "TGM": [
+   "tunis-marine",
+   "le-bac",
+   "la-goulette",
+   "la-goulette-neuve",
+   "la-goulette-casino",
+   "khereddine-tgm",
+   "l-aeroport",
+   "le-kram",
+   "carthage-salammbo",
+   "carthage-byrsa",
+   "carthage-dermech",
+   "carthage-hannibal",
+   "carthage-presidence",
+   "carthage-amilcar",
+   "sidi-bou-said",
+   "sidi-dhrif",
+   "la-corniche",
+   "la-marsa-plage"
+  ],
+  "11": [
+   "tunis-marine",
+   "rue-de-turquie",
+   "moncef-bey-tunis",
+   "sidi-el-bechir",
+   "bab-jedid",
+   "bab-menara",
+   "kasbah",
+   "tunisie-telecom-kasbah",
+   "charles-nicolle",
+   "meftah-saadallah",
+   "sidi-yahia",
+   "ecole-francaise-omrane",
+   "jebel-lahmar"
+  ],
+  "12": [
+   "jardin-thameur",
+   "el-mechtel-omrane",
+   "larbi-kabadi",
+   "cafe-kawakib",
+   "jebel-lahmar",
+   "ecole-francaise-omrane",
+   "bou-fares",
+   "marche-zayatine",
+   "cite-zayatine",
+   "ezzayatine-terminus"
+  ]
+ }
+}
